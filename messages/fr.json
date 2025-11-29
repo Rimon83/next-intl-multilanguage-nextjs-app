@@ -1,0 +1,24 @@
+{
+  "Home": {
+    "title": "Bienvenue sur notre site Web",
+    "description": "Cette page montre comment utiliser next-intl pour l’internationalisation.",
+    "welcomeUser": "Bienvenue, {name} ! Vous avez {count} nouveaux messages.",
+    "notifications": " Vous avez {count, plural, =0 {aucun abonné pour l'instant} =1 {un abonné} other {# abonnés}}",
+    "price": " Total : {amount, number, ::currency/EUR}",
+    "percentage": " Achèvement : {value, number, ::percent}",
+    "custom": " Au plus 2 chiffres fractionnaires : {value, number, ::.##}",
+    "date": " La date d'aujourd'hui est {date, date, ::yyyyMMdd}",
+    "time": " L'heure actuelle est {time, time, ::HHmmss}",
+    "fullDateTime": " Date et heure complètes : {date, date, ::eeee, MMMM d, yyyy HHmmss}"
+  },
+  "Navbar": {
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+
+  "About": {
+    "title": "À propos de nous",
+    "description": "En savoir plus sur notre mission et nos valeurs."
+  }
+}
